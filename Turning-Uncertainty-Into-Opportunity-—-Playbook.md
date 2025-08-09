@@ -40,3 +40,5 @@ In the real world, **models don’t live in isolation** — they drive pricing d
 📧 Email: risk.with.taylor@gmail.com
 ***
 💡 _This Wiki is always evolving. I aim to make it as useful to the next person reading it as it was for me building it._
+
+**My ultimate goal is to have fun every step of the way!**
