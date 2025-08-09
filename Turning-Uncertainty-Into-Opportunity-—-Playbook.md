@@ -14,7 +14,8 @@ This Wiki is structured as a living portfolio of my work. It’s designed so any
 
 **Pages in This Wiki:**
 
-1. Problem Definition – Defining the business question and actuarial context.
+1. [Problem-Definition](./Problem-Definition)
+ – Defining the business question and actuarial context.
 
 2. Data Understanding & Collection – Profiling and gathering high-quality data.
 
