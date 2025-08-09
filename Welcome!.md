@@ -5,54 +5,42 @@ Welcome to my Actuarial Data Science project space.
 
 Below you’ll find a documented, end-to-end workflow that reflects **real-world actuarial modeling practices** — from understanding raw data to delivering actionable insights.  
 
-## About Me:
-Hi — I’m **Taylor Wilkerson**, a future actuary and data-driven problem solver with a background in **Finance, Information Technology, and Predictive Analytics**. 
+## **My Thought Process Behind the Modeling Approach**
 
-My work blends the precision of actuarial science with the innovation of data science to create models that turn complex risks into clear decisions.
+When I design an actuarial model, I’m not just looking for the algorithm that fits best on paper — I’m balancing statistical rigor, business relevance, and interpretability.
 
-Here, you’ll find a detailed record of how I approach problems — not just the final code, but the **thought process, actuarial reasoning, and data science techniques behind every result**.
+My process usually begins with understanding the business problem first:
 
+* What decision will this model inform?
 
-***
-## What You’ll Find Here
-This Wiki is structured as a living portfolio of my work. 
+* What are the potential costs of being wrong?
 
-It’s designed so anyone — from a hiring manager to a fellow data enthusiast — can follow my process from start to finish.
-
-**Pages in This Wiki:**
-
-1. [Problem Definition](./Problem-Definition)
- – Defining the business question and actuarial context.
-
-2. [Data Understanding](./Data-Understanding) 
- – Profiling and gathering high-quality data.
-
-3. [Data Preparation](./Data-Preparation)
- – Cleaning, feature engineering, and actuarial transformations.
-
-4. [Modeling Approach](./Modeling-Approach) 
- – Statistical models and machine learning methods.
-
-5. [Results Interpretation](./Results-Interpretation) 
-– Translating numbers into business insight.
-
-6. [Conclusion Next Steps](./Conclusion-Next-Steps) 
- – Lessons learned and potential improvements.
-
-7. [Project Archive](./Project-Archive) 
- – A quick list of past work and datasets.
+* Who will be using the results, and at what level of technical fluency?
 
 ***
-## **Why This Matters**
-In the real world, **models don’t live in isolation** — they drive pricing decisions, risk forecasts, and strategic planning. This documentation shows not only the _**how**_ of my work, but the _**why**_ behind each choice, so stakeholders can trust the outputs.
+
+## **From there, I move into method selection:**
+
+If the goal is pricing or risk segmentation, I prioritize GLMs or Tweedie models because they’re interpretable and widely accepted in insurance regulation.
+
+For exploratory work or uncovering non-linear interactions, I may experiment with tree-based models like XGBoost or LightGBM — but I still validate them against simpler benchmarks.
 
 ***
-## **Connect With Me**
 
-📄 LinkedIn: www.linkedin.com/in/taylor-n-wilkerson
+## **I also place strong emphasis on data ethics and regulatory compliance:**
 
-📧 Email: risk.with.taylor@gmail.com
+No variable enters the model unless it makes business sense and passes compliance checks.
+
+I document every transformation and assumption for transparency and auditability.
+
 ***
-💡 _This Wiki is always evolving. I aim to make it as useful to the next person reading it as it was for me building it._
 
-**My ultimate goal is to have fun every step of the way!**
+## **Finally, I focus on practical deployment:**
+
+A model that’s too complex to explain or maintain isn’t useful.
+
+I strive for a balance where performance gains are meaningful, but the model remains explainable to underwriters, actuaries, and management alike.
+
+***
+_To me, good modeling is less about finding the “perfect” algorithm and more about building something that can be trusted, maintained, and acted upon with confidence._
+
