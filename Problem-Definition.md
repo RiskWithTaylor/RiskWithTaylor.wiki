@@ -73,4 +73,4 @@ Finally, I clarify **exactly what I’ll hand over:**
 
 ***
 
-📌 Next: [Data-Understanding](./Data-Understanding) → Gathering and profiling the right data to answer the question.
+📌 Next: [Data Understanding](./Data-Understanding) → Gathering and profiling the right data to answer the question.
