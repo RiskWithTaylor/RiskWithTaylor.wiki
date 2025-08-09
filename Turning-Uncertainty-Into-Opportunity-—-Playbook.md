@@ -17,17 +17,23 @@ This Wiki is structured as a living portfolio of my work. It’s designed so any
 1. [Problem-Definition](./Problem-Definition)
  – Defining the business question and actuarial context.
 
-2. Data Understanding & Collection – Profiling and gathering high-quality data.
+2. [Data-Understanding](./Data-Understanding) 
+ – Profiling and gathering high-quality data.
 
-3. Data Preparation – Cleaning, feature engineering, and actuarial transformations.
+3. [Data-Preparation](./Data-Preparation)
+ – Cleaning, feature engineering, and actuarial transformations.
 
-4. Modeling Approach – Statistical models and machine learning methods.
+4. [Modeling-Approach](./Modeling-Approach) 
+ – Statistical models and machine learning methods.
 
-5. Results & Interpretation – Translating numbers into business insight.
+5. [Results-Interpretation](./Results-Interpretation) 
+– Translating numbers into business insight.
 
-6. Conclusion & Next Steps – Lessons learned and potential improvements.
+6. [Conclusion-Next-Steps](./Conclusion-Next-Steps) 
+ – Lessons learned and potential improvements.
 
-7. Project Archive – A quick list of past work and datasets.
+7. [Project-Archive](./Project-Archive) 
+ – A quick list of past work and datasets.
 
 ***
 ## **Why This Matters**
