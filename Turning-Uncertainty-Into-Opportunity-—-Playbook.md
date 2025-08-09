@@ -10,7 +10,9 @@ Here, you’ll find a detailed record of how I approach problems — not just th
 
 ***
 ## What You’ll Find Here
-This Wiki is structured as a living portfolio of my work. It’s designed so anyone — from a hiring manager to a fellow data enthusiast — can follow my process from start to finish.
+This Wiki is structured as a living portfolio of my work. 
+
+It’s designed so anyone — from a hiring manager to a fellow data enthusiast — can follow my process from start to finish.
 
 **Pages in This Wiki:**
 
