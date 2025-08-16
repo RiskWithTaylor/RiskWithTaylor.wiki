@@ -71,5 +71,6 @@ Certain actuarial projects require domain-specific transformations:
 * Frequency/severity separation for claims modeling.
 
 * Time-to-event formatting for survival analysis.
+***
 
-📌 Next: Modeling Approach → Choosing the right statistical or machine learning model and justifying why.
+📌 Next: [Modeling Approach](./Modeling-Approach) → Choosing the right statistical or machine learning model and justifying why.
