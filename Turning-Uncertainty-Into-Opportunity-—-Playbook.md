@@ -1,53 +1,57 @@
-_**Numbers don’t lie — but they need someone to interpret them**_
+# _**Security isn’t just defense — it’s strategy.**_
 
 ## About Me:
-Hi — I’m **Taylor Wilkerson**, a future actuary and data-driven problem solver with a background in **Finance, Information Technology, and Predictive Analytics**. 
+Hi — I’m **Taylor Wilkerson**, a cybersecurity professional and future risk leader with a background in **Information Technology, Insurance, and Financial Technology**.  
 
-My work blends the precision of actuarial science with the innovation of data science to create models that turn complex risks into clear decisions.
+My work blends the rigor of cybersecurity with the dynamics of financial services — building frameworks that protect data, manage digital risk, and turn uncertainty into opportunity.  
 
-Here, you’ll find a detailed record of how I approach problems — not just the final code, but the **thought process, actuarial reasoning, and data science techniques behind every result**.
+Here, you’ll find not just the technical side of my projects, but also the **strategic thinking and risk-driven decision making** that guide them.  
 
+---
 
-***
 ## What You’ll Find Here
-This Wiki is structured as a living portfolio of my work. 
-
-It’s designed so anyone — from a hiring manager to a fellow data enthusiast — can follow my process from start to finish.
+This Wiki is structured as a **living portfolio** of my work — designed so anyone, from a hiring manager to a fellow cyber/fintech enthusiast, can follow the process from start to finish.
 
 **Pages in This Wiki:**
 
-1. [Problem Definition](./Problem-Definition)
- – Defining the business question and actuarial context.
+1. [Problem Definition](./Problem-Definition)  
+   – Defining the security or risk challenge in a business context.  
 
-2. [Data Understanding](./Data-Understanding) 
- – Profiling and gathering high-quality data.
+2. [Data & System Understanding](./Data-Understanding)  
+   – Mapping IT environments, datasets, and potential vulnerabilities.  
 
-3. [Data Preparation](./Data-Preparation)
- – Cleaning, feature engineering, and actuarial transformations.
+3. [Preparation & Controls](./Data-Preparation)  
+   – Cleaning data, configuring systems, and establishing baselines.  
 
-4. [Modeling Approach](./Modeling-Approach) 
- – Statistical models and machine learning methods.
+4. [Solution Approach](./Modeling-Approach)  
+   – Cybersecurity frameworks, detection methods, and risk models.  
 
-5. [Results Interpretation](./Results-Interpretation) 
-– Translating numbers into business insight.
+5. [Results Interpretation](./Results-Interpretation)  
+   – Translating findings into actionable insights for decision makers.  
 
-6. [Conclusion Next Steps](./Conclusion-Next-Steps) 
- – Lessons learned and potential improvements.
+6. [Conclusion & Next Steps](./Conclusion-Next-Steps)  
+   – Lessons learned, emerging threats, and roadmap for improvement.  
 
-7. [Project Archive](./Project-Archive) 
- – A quick list of past work and datasets.
+7. [Project Archive](./Project-Archive)  
+   – A quick list of past security, insurance, and fintech-related work.  
 
-***
+---
+
 ## **Why This Matters**
-In the real world, **models don’t live in isolation** — they drive pricing decisions, risk forecasts, and strategic planning. This documentation shows not only the _**how**_ of my work, but the _**why**_ behind each choice, so stakeholders can trust the outputs.
+In today’s world, **cybersecurity and financial risk are inseparable**. From protecting customer data to ensuring compliance and trust, the stakes are higher than ever.  
 
-***
+This documentation shows not only the _**how**_ of my work, but the _**why**_ behind each choice — giving stakeholders confidence that every solution is built for resilience, not just compliance.  
+
+---
+
 ## **Connect With Me**
 
-📄 LinkedIn: www.linkedin.com/in/taylor-n-wilkerson
+📄 [LinkedIn](https://www.linkedin.com/in/taylor-n-wilkerson)  
 
-📧 Email: risk.with.taylor@gmail.com
-***
-💡 _This Wiki is always evolving. I aim to make it as useful to the next person reading it as it was for me building it._
+📧 risk.with.taylor@gmail.com  
 
-**My ultimate goal is to have fun every step of the way!**
+---
+
+💡 _This Wiki will continue to evolve as I sharpen my skills in cybersecurity, insurance, and fintech. My aim is to make it as practical and transparent as possible._  
+
+**At the end of the day, my goal is to build solutions that are secure, scalable
